@@ -23,7 +23,7 @@ dynamic = ["version"]
 dependencies = [
     "numpy>=2.0",
     "pandas>=2.0",
-    "torch>=2.12",
+    "torch>=2.11",
     "matplotlib>=3.10",
     "pre-commit>=3.7"
 ]
